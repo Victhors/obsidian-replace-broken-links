@@ -1,0 +1,29 @@
+/* Estilos para o modal de broken links */
+.broken-links-list {
+	font-size: 0.9em;
+}
+
+.broken-link-file {
+	margin-bottom: 15px;
+}
+
+.broken-link-file strong {
+	color: var(--text-accent);
+	display: block;
+	margin-bottom: 5px;
+}
+
+.broken-link-file ul {
+	margin: 0;
+	padding-left: 20px;
+}
+
+.broken-link-file li {
+	margin: 3px 0;
+}
+
+.broken-link-file code {
+	background-color: var(--background-modifier-error);
+	padding: 2px 5px;
+	border-radius: 3px;
+}

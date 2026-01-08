@@ -1,0 +1,10 @@
+{
+	"id": "replace-broken-links",
+	"name": "Replace Broken Links",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Remove brackets from broken links to clean up your graph view",
+	"author": "AlanV",
+	"authorUrl": "",
+	"isDesktopOnly": false
+}
